@@ -250,6 +250,10 @@
 	Flutter SQFLITE Example: Complete NoteKeeper App. CRUD Operation in SQLite #4.8
 </a>
 </br>
+<a href="https://docs.flutter.dev/reference/learning-resources">
+	Flutter learning resources
+</a>
+</br>
 </br>
 --------------------------------------------------------------------------------------------------------------
 </br>
