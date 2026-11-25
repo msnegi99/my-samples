@@ -254,7 +254,39 @@
 	Flutter learning resources
 </a>
 </br>
+<a href="https://docs.flutter.dev/cookbook/design/themes">
+	Flutter Themees
+</a>
 </br>
+<a href="https://www.youtube.com/watch?v=nVaRUVD0kjU&list=PLnkSW69mofsPiO_mFZz70WraMvYdafDK8&index=1">
+	Flutter GetX Tutorial By Apna Tuition Coding
+</a>
+</br>
+<a href="https://www.youtube.com/watch?v=0Peij4Wr21A&list=PLFyjjoCMAPtwnyq0HTRIadv-yxRuhKSYX&index=1">
+	Flutter GetX Tutorial By The Tech Brothers
+</a>
+</br>
+<a href="https://www.youtube.com/watch?v=bZ5e0sEZPNo&list=PL8l8kuYZPrznq7Ug-rl7BRN4eOlYAp2Dw&index=1">
+	Flutter GetX Tutorial By codeSprinkles
+</a>
+</br>
+</br>
+
+
+
+--------------------------------------------------------------------------------------------------------------
+</br>
+<h2><b>React Native</b></h2>
+</br>
+<a href="https://www.youtube.com/watch?v=XV5LwKuk3zc&list=PLRAV69dS1uWSjBBJ-egNNOd4mdblt1P4c&index=2">
+	React Native Mastery with 10 apps
+</a>
+</br>
+<a href="https://www.youtube.com/watch?v=Pc6xAcLtmeQ">
+	React Native Sqlite Local Database - CRUD Operations
+</a>
+</br>
+
 --------------------------------------------------------------------------------------------------------------
 </br>
 <h2><b>LIST OF  AI Tools</b></h2>
@@ -442,3 +474,31 @@
 </a>
 </br>
 
+--------------------------------------------------------------------------------------------------------------
+
+</br>
+<h2><b>Flutter Setup</b></h2>
+</br>
+
+android-studio-2025.3.1.2-windows
+flutterSDK3.47.7
+dart-sdk-3.13.7
+jdk-17.0.0.1
+
+gradle.properties
+kotlin.incremental=false
+
+Project SDK : <NO SDK>
+Flutter SDK Path : D:\Android\flutterSDK3.47.7
+Dart SDK Path : D:\Android\flutterSDK3.47.7\bin\cache\dart-sdk
+
+val newBuildDir: Directory =
+    rootProject.layout.buildDirectory
+        .dir("./build")
+        .get()
+		
+</br>
+
+--------------------------------------------------------------------------------------------------------------
+
+</br>

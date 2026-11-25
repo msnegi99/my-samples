@@ -1,0 +1,16 @@
+android-studio-2025.3.1.2-windows
+flutterSDK3.47.7
+dart-sdk-3.13.7
+jdk-17.0.0.1
+
+gradle.properties
+kotlin.incremental=false
+
+Project SDK : <NO SDK>
+Flutter SDK Path : D:\Android\flutterSDK3.47.7
+Dart SDK Path : D:\Android\flutterSDK3.47.7\bin\cache\dart-sdk
+
+val newBuildDir: Directory =
+    rootProject.layout.buildDirectory
+        .dir("./build")
+        .get()
