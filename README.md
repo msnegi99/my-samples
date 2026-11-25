@@ -479,24 +479,24 @@
 </br>
 <h2><b>Flutter Setup</b></h2>
 </br>
-
-android-studio-2025.3.1.2-windows
-flutterSDK3.47.7
-dart-sdk-3.13.7
-jdk-17.0.0.1
-
-gradle.properties
-kotlin.incremental=false
-
-Project SDK : <NO SDK>
-Flutter SDK Path : D:\Android\flutterSDK3.47.7
-Dart SDK Path : D:\Android\flutterSDK3.47.7\bin\cache\dart-sdk
-
-val newBuildDir: Directory =
-    rootProject.layout.buildDirectory
-        .dir("./build")
-        .get()
-		
+</br>
+android-studio-2025.3.1.2-windows</br>
+flutterSDK3.47.7</br>
+dart-sdk-3.13.7</br>
+jdk-17.0.0.1</br>
+</br>
+gradle.properties</br>
+kotlin.incremental=false</br>
+</br>
+Project SDK : <NO SDK></br>
+Flutter SDK Path : D:\Android\flutterSDK3.47.7</br>
+Dart SDK Path : D:\Android\flutterSDK3.47.7\bin\cache\dart-sdk</br>
+</br>
+val newBuildDir: Directory =</br>
+    rootProject.layout.buildDirectory</br>
+        .dir("./build")</br>
+        .get()</br>
+</br>
 </br>
 
 --------------------------------------------------------------------------------------------------------------
