@@ -270,6 +270,34 @@
 	Flutter GetX Tutorial By codeSprinkles
 </a>
 </br>
+<a href="https://www.youtube.com/watch?v=oxoN52fxJvs">
+	Flutter Permission Handler: Managing App Permissions Made Easy | amplifyabhi
+</a>
+</br>
+<a href="https://www.youtube.com/watch?v=Nx3BYN8slg8">
+	Flutter Permission : Managing App Permissions in iOS device | permission in iOS app | amplifyabhi
+</a>
+</br>
+<a href="https://androidcoding.in/permission-handler-usage-and-implementation-flutter/">
+	Permission Handler Usage and Implementation – Flutter
+</a>
+</br>
+<a href="https://www.youtube.com/watch?v=J9Tt4WHtRAg">
+	workmanager in flutter | background services | Shedule Task | Froground Task in Flutter
+</a>
+</br>
+<a href="https://www.youtube.com/watch?v=2av7TIWE5O0">
+	Flutter Workmanager not working in background or killed state. Works fine in foreground. For back...
+</a>
+</br>
+<a href="https://www.youtube.com/watch?v=1U8_Mq1QdX4">
+	Google Sign In • Flutter Auth Tutorial 
+</a>
+</br>
+<a href="https://www.youtube.com/watch?v=LMp5MIvBQEs">
+	Flutter with Google Sign-in/Login OAuth Integration using Google Cloud Console API Android & iOS
+</a>
+</br>
 </br>
 
 
@@ -479,16 +507,15 @@
 </br>
 <h2><b>Flutter Setup</b></h2>
 </br>
-</br>
 android-studio-2025.3.1.2-windows</br>
 flutterSDK3.47.7</br>
 dart-sdk-3.13.7</br>
 jdk-17.0.0.1</br>
 </br>
-gradle.properties</br>
+<u>gradle.properties file</u></br>
 kotlin.incremental=false</br>
 </br>
-Project SDK : <NO SDK></br>
+Project SDK : < NO SDK ></br>
 Flutter SDK Path : D:\Android\flutterSDK3.47.7</br>
 Dart SDK Path : D:\Android\flutterSDK3.47.7\bin\cache\dart-sdk</br>
 </br>
@@ -500,5 +527,11 @@ val newBuildDir: Directory =</br>
 </br>
 
 --------------------------------------------------------------------------------------------------------------
-
+</br>
+<h2><b>Explore the following :</b></h2>
+</br>
+</br>
+<a href="https://idx.google.com/">
+	Firebase Studio is evolving (Google AI Studio, Google Antigravity)
+</a>
 </br>
