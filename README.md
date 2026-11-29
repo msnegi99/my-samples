@@ -518,11 +518,18 @@ kotlin.incremental=false</br>
 Project SDK : < NO SDK ></br>
 Flutter SDK Path : D:\Android\flutterSDK3.47.7</br>
 Dart SDK Path : D:\Android\flutterSDK3.47.7\bin\cache\dart-sdk</br>
+Add path of bin folder of flutter and dart sdk to system path variable </br>
 </br>
 val newBuildDir: Directory =</br>
     rootProject.layout.buildDirectory</br>
         .dir("./build")</br>
         .get()</br>
+</br>
+android {
+    namespace = "com.msnegi.current_app"
+    compileSdk = 37
+    ...
+}
 </br>
 </br>
 
