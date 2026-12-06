@@ -1,0 +1,506 @@
+{
+  "type": "column",
+  "mainAxisSize": "max",
+  "crossAxisAlignment": "stretch",
+  "children": [
+    {
+      "type": "text",
+      "text": "Dynamic UI Showcase",
+      "fontSize": 28,
+      "bold": true,
+      "color": "#172554"
+    },
+    {
+      "type": "text",
+      "text": "A larger sample demonstrating the supported widget types and configuration options.",
+      "fontSize": 14,
+      "color": "#64748B"
+    },
+    {
+      "type": "spacer",
+      "height": 18
+    },
+    {
+      "type": "card",
+      "padding": 16,
+      "radius": 14,
+      "backgroundColor": "#F8FAFC",
+      "elevation": 2,
+      "children": [
+        {
+          "type": "row",
+          "mainAxisAlignment": "spaceBetween",
+          "crossAxisAlignment": "center",
+          "children": [
+            {
+              "type": "text",
+              "text": "User profile",
+              "fontSize": 20,
+              "bold": true
+            },
+            {
+              "type": "icon",
+              "name": "person",
+              "size": 30,
+              "color": "#2563EB"
+            }
+          ]
+        },
+        {
+          "type": "spacer",
+          "height": 10
+        },
+        {
+          "type": "text",
+          "text": "Mahender Negi",
+          "fontSize": 18,
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "Android & Flutter Developer",
+          "fontSize": 14,
+          "color": "#475569"
+        },
+        {
+          "type": "text",
+          "text": "9 years of mobile application development experience.",
+          "fontSize": 13,
+          "color": "#64748B"
+        },
+        {
+          "type": "spacer",
+          "height": 12
+        },
+        {
+          "type": "row",
+          "mainAxisAlignment": "spaceBetween",
+          "children": [
+            {
+              "type": "text",
+              "text": "Location: India",
+              "fontSize": 12
+            },
+            {
+              "type": "text",
+              "text": "Availability: Freelance",
+              "fontSize": 12,
+              "color": "#15803D",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "spacer",
+      "height": 18
+    },
+    {
+      "type": "text",
+      "text": "1. Text styles",
+      "fontSize": 20,
+      "bold": true
+    },
+    {
+      "type": "text",
+      "text": "Normal text example"
+    },
+    {
+      "type": "text",
+      "text": "Large bold heading",
+      "fontSize": 22,
+      "bold": true
+    },
+    {
+      "type": "text",
+      "text": "Centered text example",
+      "fontSize": 16,
+      "align": "center",
+      "color": "#7C3AED"
+    },
+    {
+      "type": "text",
+      "text": "Italic text example",
+      "italic": true,
+      "fontSize": 14
+    },
+    {
+      "type": "text",
+      "text": "Long text with ellipsis enabled to demonstrate maxLines.",
+      "fontSize": 13,
+      "maxLines": 1,
+      "ellipsis": true
+    },
+    {
+      "type": "divider",
+      "height": 24,
+      "thickness": 1,
+      "color": "#CBD5E1"
+    },
+    {
+      "type": "text",
+      "text": "2. Images",
+      "fontSize": 20,
+      "bold": true
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900",
+      "height": 180,
+      "width": 320,
+      "fit": "cover"
+    },
+    {
+      "type": "text",
+      "text": "Image widget with network URL, explicit dimensions and BoxFit.cover.",
+      "fontSize": 12,
+      "color": "#64748B"
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "text",
+      "text": "3. Buttons and actions",
+      "fontSize": 20,
+      "bold": true
+    },
+    {
+      "type": "row",
+      "mainAxisAlignment": "spaceAround",
+      "children": [
+        {
+          "type": "button",
+          "text": "Save",
+          "action": "save_profile",
+          "data": {
+            "userId": 101,
+            "source": "sample"
+          }
+        },
+        {
+          "type": "button",
+          "text": "Cancel",
+          "action": "cancel_edit",
+          "data": {
+            "returnTo": "profile"
+          }
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "text": "Submit application",
+      "action": "submit_application",
+      "data": {
+        "formId": "app-2026-01",
+        "priority": "normal"
+      }
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "text",
+      "text": "4. Containers, spacing and alignment",
+      "fontSize": 20,
+      "bold": true
+    },
+    {
+      "type": "container",
+      "padding": 14,
+      "margin": [
+        0,
+        4,
+        0,
+        4
+      ],
+      "backgroundColor": "#EFF6FF",
+      "borderColor": "#93C5FD",
+      "radius": 10,
+      "alignment": "center",
+      "children": [
+        {
+          "type": "text",
+          "text": "Centered information panel",
+          "fontSize": 16,
+          "bold": true,
+          "color": "#1D4ED8"
+        },
+        {
+          "type": "text",
+          "text": "Container with padding, margin, background, border and rounded corners.",
+          "fontSize": 12,
+          "color": "#1E40AF",
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "type": "spacer",
+      "height": 10
+    },
+    {
+      "type": "row",
+      "mainAxisAlignment": "spaceBetween",
+      "crossAxisAlignment": "center",
+      "children": [
+        {
+          "type": "text",
+          "text": "Left item"
+        },
+        {
+          "type": "text",
+          "text": "Right item",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "text",
+      "text": "5. Icons",
+      "fontSize": 20,
+      "bold": true
+    },
+    {
+      "type": "row",
+      "mainAxisAlignment": "spaceAround",
+      "children": [
+        {
+          "type": "icon",
+          "name": "home",
+          "size": 28,
+          "color": "#2563EB"
+        },
+        {
+          "type": "icon",
+          "name": "email",
+          "size": 28,
+          "color": "#0F766E"
+        },
+        {
+          "type": "icon",
+          "name": "phone",
+          "size": 28,
+          "color": "#16A34A"
+        },
+        {
+          "type": "icon",
+          "name": "favorite",
+          "size": 28,
+          "color": "#DC2626"
+        },
+        {
+          "type": "icon",
+          "name": "settings",
+          "size": 28,
+          "color": "#64748B"
+        }
+      ]
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "text",
+      "text": "6. Input fields",
+      "fontSize": 20,
+      "bold": true
+    },
+    {
+      "type": "textField",
+      "label": "Full name",
+      "hint": "Enter your full name"
+    },
+    {
+      "type": "spacer",
+      "height": 10
+    },
+    {
+      "type": "textField",
+      "label": "Email address",
+      "hint": "name@example.com"
+    },
+    {
+      "type": "spacer",
+      "height": 10
+    },
+    {
+      "type": "textField",
+      "label": "Message",
+      "hint": "Write your message here"
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "text",
+      "text": "7. Lists and repeated content",
+      "fontSize": 20,
+      "bold": true
+    },
+    {
+      "type": "list",
+      "children": [
+        {
+          "type": "row",
+          "crossAxisAlignment": "center",
+          "children": [
+            {
+              "type": "icon",
+              "name": "check",
+              "color": "#16A34A"
+            },
+            {
+              "type": "text",
+              "text": "Native Android development"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "crossAxisAlignment": "center",
+          "children": [
+            {
+              "type": "icon",
+              "name": "check",
+              "color": "#16A34A"
+            },
+            {
+              "type": "text",
+              "text": "Flutter cross-platform development"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "crossAxisAlignment": "center",
+          "children": [
+            {
+              "type": "icon",
+              "name": "check",
+              "color": "#16A34A"
+            },
+            {
+              "type": "text",
+              "text": "REST API integration"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "crossAxisAlignment": "center",
+          "children": [
+            {
+              "type": "icon",
+              "name": "check",
+              "color": "#16A34A"
+            },
+            {
+              "type": "text",
+              "text": "Bug fixing and app maintenance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "text",
+      "text": "8. Nested cards and status examples",
+      "fontSize": 20,
+      "bold": true
+    },
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "card",
+          "padding": 12,
+          "radius": 10,
+          "children": [
+            {
+              "type": "text",
+              "text": "Projects",
+              "fontSize": 12,
+              "color": "#64748B"
+            },
+            {
+              "type": "text",
+              "text": "24",
+              "fontSize": 24,
+              "bold": true,
+              "color": "#1D4ED8"
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "padding": 12,
+          "radius": 10,
+          "children": [
+            {
+              "type": "text",
+              "text": "Completed",
+              "fontSize": 12,
+              "color": "#64748B"
+            },
+            {
+              "type": "text",
+              "text": "19",
+              "fontSize": 24,
+              "bold": true,
+              "color": "#15803D"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "spacer",
+      "height": 12
+    },
+    {
+      "type": "container",
+      "padding": 12,
+      "backgroundColor": "#ECFDF5",
+      "radius": 8,
+      "children": [
+        {
+          "type": "row",
+          "crossAxisAlignment": "center",
+          "children": [
+            {
+              "type": "icon",
+              "name": "check",
+              "color": "#15803D"
+            },
+            {
+              "type": "text",
+              "text": "All sample sections loaded",
+              "bold": true,
+              "color": "#166534"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "spacer",
+      "height": 20
+    },
+    {
+      "type": "text",
+      "text": "End of dynamic widget showcase",
+      "fontSize": 12,
+      "align": "center",
+      "color": "#94A3B8"
+    }
+  ]
+}
