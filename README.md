@@ -314,6 +314,11 @@
 	React Native Sqlite Local Database - CRUD Operations
 </a>
 </br>
+<a href="https://www.youtube.com/watch?v=fjuBIvDb1-4">
+	React Native Project Structure Explained | Android, iOS & Important Files (Hindi)
+</a>
+</br>
+
 
 --------------------------------------------------------------------------------------------------------------
 </br>
@@ -542,3 +547,8 @@ android {
 	Firebase Studio is evolving (Google AI Studio, Google Antigravity)
 </a>
 </br>
+<a href="https://www.youtube.com/watch?v=pNIFA5o9ebU">
+	Control All Mobile Devices 😳 ManageEngine MDM Full Guide
+</a>
+</br>
+
