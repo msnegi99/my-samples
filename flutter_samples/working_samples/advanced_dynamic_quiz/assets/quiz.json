@@ -1,0 +1,62 @@
+{
+  "title": "Multimedia Explorer Quiz",
+  "description": "Learn by looking, listening and watching.",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "image",
+      "question": "Which planet is shown in this image?",
+      "mediaUrl": "https://images.unsplash.com/photo-1614732484003-ef9881555dc3?w=1200",
+      "options": [
+        "Mars",
+        "Earth",
+        "Jupiter",
+        "Venus"
+      ],
+      "answerIndex": 0,
+      "explanation": "Mars is often called the Red Planet because iron minerals on its surface give it a reddish appearance."
+    },
+    {
+      "id": "q2",
+      "type": "audio",
+      "question": "Listen to the audio clip. What kind of environment does it suggest?",
+      "mediaUrl": "https://actions.google.com/sounds/v1/ambiences/forest_ambience.ogg",
+      "options": [
+        "A busy road",
+        "A forest",
+        "A railway station",
+        "A classroom"
+      ],
+      "answerIndex": 1,
+      "explanation": "Forest ambience commonly includes natural sounds such as birds, insects and rustling leaves."
+    },
+    {
+      "id": "q3",
+      "type": "video",
+      "question": "Watch the short animation. Which type of media are you watching?",
+      "mediaUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "options": [
+        "A live sports broadcast",
+        "An animated film",
+        "A weather report",
+        "A news interview"
+      ],
+      "answerIndex": 1,
+      "explanation": "Big Buck Bunny is a computer-animated short film."
+    },
+    {
+      "id": "q4",
+      "type": "image",
+      "question": "Which natural feature is visible in the picture?",
+      "mediaUrl": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200",
+      "options": [
+        "A mountain range",
+        "A coral reef",
+        "A desert dune",
+        "A city skyline"
+      ],
+      "answerIndex": 0,
+      "explanation": "The image shows a mountain landscape with prominent peaks."
+    }
+  ]
+}

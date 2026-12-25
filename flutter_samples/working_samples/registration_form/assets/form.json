@@ -1,0 +1,31 @@
+{
+ "title": "Registration",
+ "fields": [
+  {"type":"name","key":"name","label":"Name","parts":[
+    {"key":"firstName","label":"First name","maxLength":10,"required":true},
+    {"key":"middleName","label":"Middle name","maxLength":10,"required":false},
+    {"key":"lastName","label":"Last name","maxLength":10,"required":true}]},
+  {"type":"comment","key":"address","label":"Address","maxLength":200,"required":true},
+  {"type":"email","key":"email","label":"Email","maxLength":30,"required":true},
+  {"type":"password","key":"password","label":"Password","minLength":8,"maxLength":10,"required":true},
+  {"type":"confirm","key":"confirmPassword","label":"Confirm password","match":"password"},
+  {"type":"radio","key":"gender","label":"Gender","options":["Male","Female"],"required":true},
+  {"type":"date","key":"dob","label":"Date of birth","required":true},
+  {"type":"phone","key":"phone","label":"Phone no.","required":true,"codes":[
+    {"code":"+91","country":"IN","min":10,"max":10},
+    {"code":"+1","country":"US/CA","min":10,"max":10},
+    {"code":"+44","country":"UK","min":10,"max":10},
+    {"code":"+61","country":"AU","min":9,"max":9},
+    {"code":"+971","country":"AE","min":9,"max":9},
+    {"code":"+65","country":"SG","min":8,"max":8}]},
+  {"type":"dropdown","key":"country","label":"Country","required":true,
+   "options":["India","United States","Canada","United Kingdom","Australia","United Arab Emirates","Singapore"]},
+  {"type":"checkboxes","key":"services","label":"Services","required":true,
+   "options":["Designing","App development","Laptop Repair"]},
+  {"type":"photo","key":"photo","label":"Photo","required":true},
+  {"type":"agree","key":"terms","label":"I agree to the terms and conditions"},
+  {"type":"switch","key":"weekly","label":"Weekly subscription"}
+ ],
+ "submit":"Submit",
+ "cancel":"Cancel"
+}

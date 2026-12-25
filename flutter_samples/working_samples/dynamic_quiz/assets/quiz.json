@@ -1,0 +1,54 @@
+{
+  "title": "Flutter Programming Quiz",
+  "description": "Test your Flutter knowledge",
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is Flutter?",
+      "options": [
+        "Programming Language",
+        "UI Framework",
+        "Database",
+        "Operating System"
+      ],
+      "answer": 1,
+      "explanation": "Flutter is a UI framework developed by Google."
+    },
+    {
+      "id": 2,
+      "question": "Which language is used in Flutter?",
+      "options": [
+        "Java",
+        "Kotlin",
+        "Dart",
+        "Python"
+      ],
+      "answer": 2,
+      "explanation": "Flutter uses the Dart programming language."
+    },
+    {
+      "id": 3,
+      "question": "Which widget is used for vertical layout?",
+      "options": [
+        "Row",
+        "Column",
+        "Stack",
+        "Container"
+      ],
+      "answer": 1,
+      "explanation": "Column arranges widgets vertically."
+    },
+    {
+      "id": 4,
+      "question": "Which widget is commonly used to accept text input?",
+      "options": [
+        "TextField",
+        "Image",
+        "Icon",
+        "Scaffold"
+      ],
+      "answer": 0,
+      "explanation": "TextField allows users to enter text."
+    }
+  ]
+}
